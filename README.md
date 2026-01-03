@@ -8,37 +8,6 @@ This project demonstrates a complete Linux server monitoring setup using:
 
 The setup was implemented on **RHEL 9** and validated using real load simulations.
 
-linux-server-monitoring-zabbix-nagios-netdata/
-│
-├── docs/
-│   ├── architecture.md
-│   ├── monitoring-flow.md
-│   ├── alerts-and-triggers.md
-│
-├── zabbix/
-│   ├── installation.md
-│   ├── agent-setup.md
-│   ├── database-setup.md
-│   ├── triggers.md
-│   └── commands.md
-│
-├── nagios/
-│   ├── installation.md
-│   ├── services-monitored.md
-│   └── commands.md
-│
-├── netdata/
-│   ├── installation.md
-│   ├── dashboards.md
-│   └── troubleshooting.md
-│
-├── commands/
-│   ├── cpu-monitoring.md
-│   ├── memory-swap.md
-│   ├── disk-monitoring.md
-│   └── load-testing.md
-│
-├── server&client monitoring report
 ---
 
 ## 🏗️ Architecture
